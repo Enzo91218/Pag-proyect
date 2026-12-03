@@ -187,7 +187,7 @@ p { margin: 0; }
 .project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: auto; }
 .note { font-size: 0.85rem; color: var(--text-muted); opacity: 0.8; }
 
-.project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 28px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 28px; }
 .project-card {
   display: flex; flex-direction: column; gap: 16px; padding: 18px 18px 24px; border-radius: var(--radius);
   background: var(--surface); border: 1px solid var(--border);
@@ -221,7 +221,7 @@ p { margin: 0; }
 .phone-chip-row i { flex: 1; height: 16px; border-radius: 6px; background: #1e3a5f; }
 
 .visual-maze { background: radial-gradient(circle at 70% 30%, rgba(251, 146, 60, 0.3), transparent 60%), linear-gradient(135deg, #2a1608, #120c06); }
-.visual-maze svg { width: 78%; height: auto; }
+.visual-maze svg { width: auto; height: 76%; max-width: 86%; }
 .visual-maze path { fill: none; stroke: #fdba74; stroke-width: 2.4; stroke-linecap: round; }
 .maze-player { fill: #f97316; animation: walk 6s ease-in-out infinite; }
 .maze-exit { fill: #34d399; }
@@ -244,6 +244,20 @@ p { margin: 0; }
 .mini-text { height: 6px; width: 85%; border-radius: 4px; background: #334155; }
 .mini-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
 .mini-cards i { height: 26px; border-radius: 6px; background: #1e1b4b; border: 1px solid rgba(124, 92, 255, 0.3); }
+
+.visual-sticker { background: radial-gradient(circle at 30% 30%, rgba(44, 207, 127, 0.35), transparent 60%), linear-gradient(135deg, #062a1e, #0a1a14); display: flex; align-items: center; justify-content: center; gap: 22px; }
+.sticker-icon { width: 86px; height: 86px; border-radius: 22px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); transform: rotate(-6deg); transition: transform 0.4s; }
+.project-card:hover .sticker-icon { transform: rotate(0deg) scale(1.05); }
+.sound-wave { display: flex; align-items: center; gap: 5px; height: 60px; }
+.sound-wave i { width: 6px; border-radius: 4px; background: #2ccf7f; animation: wave 1.2s ease-in-out infinite; }
+.sound-wave i:nth-child(1) { height: 30%; animation-delay: 0s; }
+.sound-wave i:nth-child(2) { height: 70%; animation-delay: 0.1s; }
+.sound-wave i:nth-child(3) { height: 45%; animation-delay: 0.2s; }
+.sound-wave i:nth-child(4) { height: 95%; animation-delay: 0.3s; }
+.sound-wave i:nth-child(5) { height: 55%; animation-delay: 0.4s; }
+.sound-wave i:nth-child(6) { height: 80%; animation-delay: 0.5s; }
+.sound-wave i:nth-child(7) { height: 35%; animation-delay: 0.6s; }
+@keyframes wave { 50% { transform: scaleY(0.4); } }
 
 /* ===================== Experiencia ===================== */
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; position: relative; }
@@ -289,7 +303,7 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
-  .dot, .maze-player { animation: none; }
+  .dot, .maze-player, .sound-wave i { animation: none; }
   .btn:hover, .project-card:hover { transform: none; }
 }
 
